@@ -6,7 +6,6 @@ drum sequencer (**StepBro**) and a 303-style synth (**Yummy Gummy**) in one, cla
 (MIDI and 48 kHz audio, no drivers, powered by USB).
 
 - **Firmware, manuals and the StepDaddy updater:** https://github.com/AlexKokoschka/StepDaddy
-  (Step Sister support in StepDaddy is coming soon. Until then, Step Sisters ship with the firmware installed.)
 - **Licence:** CERN-OHL-S-2.0 (see `LICENSE`). If you distribute or sell something based on this
   design, share your modified design files under the same licence.
 
@@ -56,7 +55,8 @@ RPI-RP2 by itself.
 4. Check the part placement preview, especially the rotation of the RP2040, the LED driver and the
    USB-C connector.
 
-Then install the firmware with StepDaddy, once it supports the Step Sister.
+Then install the firmware with StepDaddy (1.4.0 or later), or copy `StepSister_firmware_v<version>.uf2`
+from the StepDaddy release onto the RPI-RP2 drive.
 
 ---
 
